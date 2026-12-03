@@ -1,0 +1,6 @@
+ARCHIVO/
+NOTAS/
+indice.db
+*.log
+estado.json
+__pycache__/
